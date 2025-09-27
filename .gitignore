@@ -1,0 +1,24 @@
+# Environment files
+.env
+.env.*
+*.env
+*.env.*
+env
+env.*
+**/.env
+**/.env.*
+**/*.env
+**/*.env.*
+
+# Keep example env templates
+!*.example
+!**/*.example
+node_modules
+
+ # Python virtual environments
+ venv/
+ .venv/
+ **/venv/
+ **/.venv/
+ jobboard_backend/venv/
+

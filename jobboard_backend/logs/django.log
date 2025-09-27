@@ -1,0 +1,9 @@
+INFO 2025-09-23 18:21:35,551 autoreload 1928 16828 Watching for file changes with StatReloader
+INFO 2025-09-23 18:26:26,166 autoreload 16616 15888 Watching for file changes with StatReloader
+INFO 2025-09-23 18:28:10,390 autoreload 16616 15888 E:\Deepa\job-portal\jobboard_backend\users\views\__init__.py changed, reloading.
+INFO 2025-09-23 18:28:28,278 autoreload 17156 8032 Watching for file changes with StatReloader
+INFO 2025-09-23 18:31:40,770 autoreload 17156 8032 E:\Deepa\job-portal\jobboard_backend\users\views\__init__.py changed, reloading.
+INFO 2025-09-24 00:01:01,786 autoreload 33560 19372 Watching for file changes with StatReloader
+INFO 2025-09-24 00:09:12,112 autoreload 28352 16172 Watching for file changes with StatReloader
+INFO 2025-09-24 00:13:38,490 autoreload 31364 29604 Watching for file changes with StatReloader
+INFO 2025-09-24 00:18:37,009 autoreload 4800 5300 Watching for file changes with StatReloader
